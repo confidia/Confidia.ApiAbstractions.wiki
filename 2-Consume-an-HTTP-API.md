@@ -17,7 +17,7 @@ If there's no .NET support or this is a new API you have created, we need to cre
 Install the nuget package:
 
 ```
-TimCodes.ApiAbstractions.Http
+Confidia.ApiAbstractions.Http
 ```
 
 # Create your client interface

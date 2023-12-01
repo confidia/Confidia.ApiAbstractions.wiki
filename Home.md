@@ -9,13 +9,13 @@ It is a flexible and extensible library, allowing you to swap out custom impleme
 For building APIs, you should install the following nuget package
 
 ```
-TimCodes.ApiAbstractions.Http.Server
+Confidia.ApiAbstractions.Http.Server
 ```
 For consuming APIs in strongly typed API clients, you should install the following nuget package
 
 ```
-TimCodes.ApiAbstractions.Http
+Confidia.ApiAbstractions.Http
 ```
-Note the packages only support .NET 6+, there are no plans to backport this.
+Note the packages only support .NET 8+, there are no plans to backport this.
 
 The following pages will go into more detail on how to get started creating an API and .NET client.

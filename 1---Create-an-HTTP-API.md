@@ -2,7 +2,7 @@ The bulk of this package is targeted to help create API **clients**. On the serv
 
 Begin with a new or existing .NET Core web project (.NET 6) as you normally would.
 
-Install the `TimCodes.ApiAbstractions.Http.Server` nuget package.
+Install the `Confidia.ApiAbstractions.Http.Server` nuget package.
 
 Object payloads returned from Controllers should be changed to inherit from `HttpApiMessageBase` and the `IActionResult` that is returned should be calculated by `this.HttpApiResult(message)` where `message` has been created by the methods found in `ApiMessageBuilder`:
 
